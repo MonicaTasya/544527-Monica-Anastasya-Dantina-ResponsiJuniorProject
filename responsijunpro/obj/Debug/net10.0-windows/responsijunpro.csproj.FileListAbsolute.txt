@@ -1,0 +1,8 @@
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.csproj.AssemblyReference.cache
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.Form1.resources
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.csproj.GenerateResource.cache
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.AssemblyInfoInputs.cache
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.AssemblyInfo.cs
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.csproj.CoreCompileInputs.cache
+C:\Users\monica\source\repos\responsijunpro\responsijunpro\obj\Debug\net10.0-windows\responsijunpro.sourcelink.json
